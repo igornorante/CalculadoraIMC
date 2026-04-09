@@ -1,0 +1,175 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".Relatorio_Nutricional">
+
+
+    <TextView
+        android:id="@+id/texto_relatorio"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Relatório Nutricional"
+        android:textSize="35dp"
+        android:layout_marginTop="20dp"
+        android:layout_marginLeft="40dp"
+        android:textStyle="italic">
+    </TextView>
+
+    <TextView
+        android:id="@+id/nome_texto"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Nome:"
+        android:textSize="23dp"
+        android:layout_below="@id/texto_relatorio"
+        android:layout_marginTop="40dp"
+        android:textStyle="bold"
+        android:layout_marginLeft="40dp">
+    </TextView>
+    
+    <EditText
+        android:id="@+id/nome_obtido"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_toRightOf="@+id/nome_texto"
+        android:layout_below="@id/texto_relatorio"
+        android:layout_marginTop="30dp"
+        android:textSize="23dp"
+        android:typeface="serif">
+    </EditText>
+
+    <TextView
+        android:id="@+id/idade_texto"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Idade:"
+        android:textSize="23dp"
+        android:layout_below="@id/nome_texto"
+        android:layout_marginTop="20dp"
+        android:textStyle="bold"
+        android:layout_marginLeft="40dp">
+    </TextView>
+
+    <EditText
+        android:id="@+id/idade_obtido"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_toRightOf="@+id/idade_texto"
+        android:layout_below="@id/nome_texto"
+        android:layout_marginTop="10dp"
+        android:textSize="23dp"
+        android:typeface="serif">
+    </EditText>
+
+    <TextView
+        android:id="@+id/peso_texto"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Peso:"
+        android:textSize="23dp"
+        android:layout_below="@id/idade_texto"
+        android:layout_marginTop="20dp"
+        android:textStyle="bold"
+        android:layout_marginLeft="40dp">
+    </TextView>
+
+    <EditText
+        android:id="@+id/peso_obtido"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_toRightOf="@+id/peso_texto"
+        android:layout_below="@id/idade_texto"
+        android:layout_marginTop="10dp"
+        android:textSize="23dp"
+        android:typeface="serif">
+    </EditText>
+
+    <TextView
+        android:id="@+id/Altura_texto"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Altura:"
+        android:textSize="23dp"
+        android:layout_below="@id/peso_texto"
+        android:layout_marginTop="20dp"
+        android:textStyle="bold"
+        android:layout_marginLeft="40dp">
+    </TextView>
+
+    <EditText
+        android:id="@+id/Altura_obtido"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_toRightOf="@+id/Altura_texto"
+        android:layout_below="@id/peso_texto"
+        android:layout_marginTop="10dp"
+        android:textSize="23dp"
+        android:typeface="serif">
+    </EditText>
+
+    <TextView
+        android:id="@+id/IMC_texto"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="IMC:"
+        android:textSize="23dp"
+        android:layout_below="@id/Altura_texto"
+        android:layout_marginTop="20dp"
+        android:textStyle="bold"
+        android:layout_marginLeft="40dp">
+    </TextView>
+
+    <EditText
+        android:id="@+id/IMC_obtido"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_toRightOf="@+id/IMC_texto"
+        android:layout_below="@id/Altura_texto"
+        android:layout_marginTop="10dp"
+        android:textSize="23dp"
+        android:typeface="serif">
+    </EditText>
+
+    <TextView
+        android:id="@+id/Classificacao_texto"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Classificação:"
+        android:textSize="23dp"
+        android:layout_below="@id/IMC_texto"
+        android:layout_marginTop="20dp"
+        android:textStyle="bold"
+        android:layout_marginLeft="40dp">
+    </TextView>
+
+    <EditText
+        android:id="@+id/Classificacao_obtido"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_toRightOf="@+id/Classificacao_texto"
+        android:layout_below="@id/IMC_texto"
+        android:layout_marginTop="10dp"
+        android:textSize="23dp"
+        android:typeface="serif">
+    </EditText>
+    
+    
+    <Button
+        android:id="@+id/botao_voltar"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/Classificacao_texto"
+        android:layout_marginLeft="80dp"
+        android:layout_marginTop="50dp"
+        android:textSize="20dp"
+        android:text="Realizar Novo Cálculo">
+
+    </Button>
+
+
+
+</RelativeLayout>
